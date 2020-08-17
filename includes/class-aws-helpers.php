@@ -146,6 +146,10 @@ if ( ! class_exists( 'AWS_Helpers' ) ) :
                 '&#37;', //percent sign
                 '&#38;', //ampersand
                 '&amp;', //ampersand
+                '&lsquo;', //opening single quote
+                '&rsquo;', //closing single quote & apostrophe
+                '&ldquo;', //opening double quote
+                '&rdquo;', //closing double quote
                 '&#39;', //single quote
                 '&#039;', //single quote
                 '&#40;', //opening parenthesis
