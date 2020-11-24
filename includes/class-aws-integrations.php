@@ -226,6 +226,12 @@ if ( ! class_exists( 'AWS_Integrations' ) ) :
                 include_once( AWS_DIR . '/includes/modules/divi/class-divi-aws-module.php' );
             }
 
+            // WCFM - WooCommerce Multivendor Marketplace
+            if ( class_exists( 'WCFMmp' ) ) {
+                include_once( AWS_DIR . '/includes/modules/class-aws-wcfm.php' );
+                AWS_WCFM::instance();
+            }
+
         }
 
         /*
@@ -1100,6 +1106,11 @@ if ( ! class_exists( 'AWS_Integrations' ) ) :
 
             if ( 'Venedor' === $this->current_theme ) {
                 $selectors[] = '#search-form form';
+            }
+
+            // WCFM - WooCommerce Multivendor Marketplace
+            if ( class_exists( 'WCFMmp' ) ) {
+                $selectors[] = '#wcfmmp-store .woocommerce-product-search';
             }
 
             return $selectors;
